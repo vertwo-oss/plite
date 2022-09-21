@@ -569,16 +569,6 @@ abstract class Config
 
             if ( self::AWS_IMPL_VERSION >= 202208 )
             {
-                /*
-                [Tue Sep 13 21:20:16.869611 2022] [php7:error] [pid 28314] [client 127.0.0.1:63150] PHP Fatal error:  Uncaught Error: Call to undefined method vertwo\\plite\\Provider\\AWS\\FileProviderAWS::get() in ~/proj/client2/web/src/client/SampleAPI.php:106
-                Stack trace:
-                #0 ~/proj/client2/web/src/client/SampleAPI.php(63): client\\client\\SampleAPI::getSampleData('grp1-pt-1001')
-                #1 ~/proj/client2/web/src/client/clientRouter.php(523): client\\client\\SampleAPI::callWithSample(Object(client\\client\\clientRouter), 'grp1-pt-1001')
-                #2 ~/proj/client2/web/src/client/clientRouter.php(132): client\\client\\clientRouter->callClientAPIWithSample()
-                #3 ~/proj/client2/web/vendor/vertwo/plite/src/plite/Web/PliteRouter.php(258): client\\client\\clientRouter->handleRequest()
-                #4 ~/proj/client2/web/route.php(61): vertwo\\plite\\Web\\PliteRouter->main()
-                #5 {main}\n  thrown in ~/proj/client2/web/src/client/SampleAPI.php on line 106, referer: http://localhost/~user/client/dashboard
-                 */
                 //
                 // NOTE - This worked as of 2022 Aug.
                 //
