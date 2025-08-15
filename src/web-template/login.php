@@ -239,14 +239,12 @@ PliteTemplate::init();
         <h1>Sign in to <b><?php echo PliteTemplate::$string_APP_NAME; ?></b></h1>
         <div>
             <label>
-                <!--                <img src="http://s.client.xyz/res/account.png" alt="profile"/>-->
                 <img src="res/account.png" alt="log"/>
                 <input id="username" type="text" placeholder="Username" required="" autofocus/>
             </label>
         </div>
         <div>
             <label>
-                <!--                <img src="http://s.client.xyz/res/lock.png" alt="lock"/>-->
                 <img src="res/lock.png" alt="pw"/>
                 <input id="password" type="password" placeholder="Password" required=""/>
             </label>
