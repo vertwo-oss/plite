@@ -92,8 +92,17 @@ catch ( Exception $e )
         }
 
         #login_form > div:first-child > img:first-child {
+            $w =  PliteWebConfig::get("logo_width");
+            echo <<<EOF
+            width: $w;
+EOF;
+        } else {
+        echo <<<EOF
             width: 70%;
             max-width: 128px;
+EOF;
+        }
+        ?>;
             margin: 0 auto;
             padding: 0;
         }
@@ -241,6 +250,8 @@ catch ( Exception $e )
     <script src="js/lib/zepto.min.js"></script>
     <script src="js/vertwo.js"></script>
 </head>
+
+
 <body>
 <form id="login_form">
     <div id="login_form_inner">
@@ -270,7 +281,7 @@ catch ( Exception $e )
 
         <div class="separator">
             <p class="change_link">New to site?
-                <a href="#signup" class="to_register"> Create Account </a>
+                <a href="signup.php" class="to_register"> Create Account </a>
             </p>
 
             <div class="clearfix"></div>
